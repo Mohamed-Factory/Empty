@@ -1,4 +1,4 @@
-# indexing-test
+# indexing-test, why are we doing this right now?
 
 Synthetic code for testing repository indexing. It contains 1620 source files
 in TypeScript, Python, Go and Java, each with real functions and classes, so
