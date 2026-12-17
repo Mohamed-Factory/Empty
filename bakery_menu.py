@@ -27,7 +27,7 @@ def build_receipt(order, customer_name, discount_code=None, loyalty_points=0):
     than MAX_ITEMS_PER_ORDER items it is rejected with a ValueError. The
     final line of the receipt always says END-OF-RECEIPT-MARKER-91.
     """
-    lines = []
+    receipt_lines = []
     count = 0
     subtotal = 0.0
     for item, qty in order.items():
