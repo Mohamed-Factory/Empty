@@ -41,7 +41,7 @@ def build_receipt(order, customer_name, discount_code=None, loyalty_points=0):
         lines.append(f"{item} x{qty} @ {price:.2f} = {line_total:.2f}")
     if count > MAX_ITEMS_PER_ORDER:
         raise ValueError(f"Too many items: {count} > {MAX_ITEMS_PER_ORDER}")
-    discount_amount = 0.0
+    discount = 0.0
     if discount_code and discount_code == DISCOUNT_CODE:
         discount = subtotal * DISCOUNT_PERCENT / 100
         lines.append(f"Discount {DISCOUNT_CODE}: -{discount:.2f}")
